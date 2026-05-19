@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #1e1e1e;
+    color: #cccccc;
+    overflow: hidden;
+}
+
+.app-header {
+    background-color: #333333;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #444;
+}
+
+.app-header h1 {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.status-bar {
+    font-size: 0.9rem;
+    color: #4CAF50;
+}
+
+.main-container {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+.sidebar {
+    width: 300px;
+    background-color: #252526;
+    border-right: 1px solid #444;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.sidebar h3 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+#ai-planner-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+#plan-steps {
+    list-style-type: none;
+    margin: 10px 0;
+    flex: 1;
+    overflow-y: auto;
+}
+
+#plan-steps li {
+    padding: 5px;
+    border-bottom: 1px solid #444;
+    font-size: 0.9rem;
+}
+
+.ai-input {
+    display: flex;
+    margin-top: 10px;
+}
+
+.ai-input input {
+    flex: 1;
+    padding: 8px;
+    background-color: #3c3c3c;
+    border: 1px solid #555;
+    color: white;
+    outline: none;
+}
+
+.ai-input button {
+    padding: 8px 15px;
+    background-color: #007acc;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.ai-input button:hover {
+    background-color: #005f9e;
+}
+
+.editor-terminal-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+#editor-container {
+    flex: 2;
+    border-bottom: 1px solid #444;
+}
+
+#terminal-container {
+    flex: 1;
+    background-color: #000;
+    padding: 5px;
+}

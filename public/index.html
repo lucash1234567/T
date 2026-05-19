@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autonomous AI IDE</title>
+
+    <!-- Monaco Editor CSS -->
+    <link rel="stylesheet" data-name="vs/editor/editor.main" href="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.45.0/min/vs/editor/editor.main.min.css">
+
+    <!-- xterm.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/xterm@5.3.0/css/xterm.css" />
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="app-header">
+        <h1>Autonomous AI IDE</h1>
+        <div class="status-bar">
+            <span id="ai-status">AI Status: Idle</span>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <div class="sidebar">
+            <h3>AI Planner & Files</h3>
+            <div id="ai-planner-panel">
+                <p><strong>Goal:</strong> <span id="current-goal">Waiting for user input...</span></p>
+                <ul id="plan-steps">
+                    <!-- Plan steps populated dynamically -->
+                </ul>
+                <div class="ai-input">
+                    <input type="text" id="ai-prompt" placeholder="Instruct the AI to do something...">
+                    <button id="send-ai-btn">Send</button>
+                </div>
+            </div>
+            <div id="file-tree">
+                <!-- File tree populated dynamically -->
+            </div>
+        </div>
+
+        <div class="editor-terminal-container">
+            <div id="editor-container"></div>
+            <div id="terminal-container"></div>
+        </div>
+    </div>
+
+    <!-- Monaco Editor Scripts -->
+    <script>var require = { paths: { 'vs': 'https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.45.0/min/vs' } };</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.45.0/min/vs/loader.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.45.0/min/vs/editor/editor.main.nls.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.45.0/min/vs/editor/editor.main.js"></script>
+
+    <!-- xterm.js Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/xterm@5.3.0/lib/xterm.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xterm-addon-fit@0.8.0/lib/xterm-addon-fit.js"></script>
+
+    <!-- App Logic -->
+    <script src="/js/app.js"></script>
+</body>
+</html>
